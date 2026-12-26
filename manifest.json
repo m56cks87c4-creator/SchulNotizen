@@ -1,0 +1,33 @@
+{
+ "id": "./",
+ "name": "Schul-Notizen",
+ "short_name": "Notizen",
+ "description": "Notiz-App für die Schule: Fächer als Ordner, Heftseiten für den Apple Pencil, Stundenplan mit Foto-Erkennung, To-do-Liste mit Streak, Kalender, Noten, Karteikarten und Lernzeit. Läuft offline, alles bleibt auf dem Gerät.",
+ "lang": "de",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#f2f2f7",
+ "theme_color": "#f2f2f7",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
